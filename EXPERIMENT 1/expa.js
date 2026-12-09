@@ -16,9 +16,7 @@ class EventEmitter {
     }
 }
 
-
 const emitter = new EventEmitter();
-
 
 emitter.on("greet", () => {
     console.log("Hello! Welcome.");
